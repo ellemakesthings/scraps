@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Flatlay Notebook",
+  "version": "0.1.0",
+  "description": "Cut stickers out of any page and keep them on a sticker sheet beside your notebook.",
+  "action": {
+    "default_title": "Punch out a sticker (⌃S)",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "background": {
+    "service_worker": "extension/sw.js"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "commands": {
+    "punch": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+S",
+        "mac": "MacCtrl+S"
+      },
+      "description": "Punch out a sticker on this page"
+    },
+    "open-notebook": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+N",
+        "mac": "MacCtrl+N"
+      },
+      "description": "Open the notebook"
+    }
+  }
+}

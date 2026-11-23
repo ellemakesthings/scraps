@@ -1,0 +1,81 @@
+name: Flatlay
+options:
+  bundleIdPrefix: com.elle
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    DEVELOPMENT_TEAM: 949H4P5KYZ        # Eliana Jansick (Personal Team) — swap for the paid team when it exists
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "2"         # iPad only
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: NO   # the copy script reads the notebook from its Studio folder
+    WEB_SRC: $(SRCROOT)/../browser
+targets:
+  Flatlay:
+    type: application
+    platform: iOS
+    sources:
+      - path: Flatlay
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.elle.flatlaynotebook
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_CFBundleDisplayName: Flatlay
+    scheme:
+      testTargets: [FlatlayUITests]
+    info:
+      path: Flatlay/Info.plist
+      properties:
+        CFBundleDisplayName: Flatlay
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UIRequiresFullScreen: true
+        UIStatusBarHidden: true
+        UIViewControllerBasedStatusBarAppearance: false
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        NSCameraUsageDescription: Take a photo to add as a print in the photo envelope.
+        ITSAppUsesNonExemptEncryption: false
+    postBuildScripts:
+      - name: Bundle the notebook
+        basedOnDependencyAnalysis: false
+        script: |
+          set -euo pipefail
+          OUT="${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/web"
+          echo "notebook from ${WEB_SRC} -> ${OUT}"
+          [ -f "${WEB_SRC}/index.html" ] || { echo "error: notebook not found at WEB_SRC=${WEB_SRC}"; exit 1; }
+          mkdir -p "${OUT}"
+          # the engine (Chrome-extension-only files left out); rsync -a doesn't carry xattrs, so iCloud's tags stay behind
+          rsync -a --delete --exclude '.*' --exclude '*.md' --exclude 'manifest.json' --exclude 'icons/' \
+            --exclude 'extension/sw.js' --exclude 'extension/punch.js' --exclude 'fonts/' \
+            "${WEB_SRC}/" "${OUT}/"
+          rsync -a --delete --exclude '.*' "${SRCROOT}/Fonts/" "${OUT}/fonts/"
+          # fonts come from the bundle, not Google, so the notebook works offline
+          /usr/bin/python3 - "${OUT}/index.html" <<'PY'
+          import re, sys
+          p = sys.argv[1]; s = open(p).read()
+          s = re.sub(r'<link rel="preconnect"[^>]*>\n?', '', s)
+          s = re.sub(r'<link href="https://fonts\.googleapis\.com/[^"]*" rel="stylesheet">', '<link href="fonts/fonts.css" rel="stylesheet">', s)
+          open(p, 'w').write(s)
+          PY
+          # codesign refuses resource forks / Finder info (the homebase trap)
+          xattr -cr "${OUT}"
+
+  FlatlayUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: FlatlayUITests
+    dependencies:
+      - target: Flatlay
+    settings:
+      base:
+        TEST_TARGET_NAME: Flatlay
+        PRODUCT_BUNDLE_IDENTIFIER: com.elle.flatlaynotebook.uitests
+        GENERATE_INFOPLIST_FILE: YES

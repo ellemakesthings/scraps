@@ -1,0 +1,482 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0454E2C29309BE3B7DD3450A /* NotebookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B97C2C97129D659BA6C07E6D /* NotebookView.swift */; };
+		2C46E2AA41A47950ADB67BA8 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 902A300AF9A53D1CC094E225 /* PrivacyInfo.xcprivacy */; };
+		426B894E002806877EE3807D /* PhotoSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = B73E553059842BA684A0B9DD /* PhotoSource.swift */; };
+		6E532E4B2716A9CA99424204 /* bridge.js in Resources */ = {isa = PBXBuildFile; fileRef = 71E758F982C12DB9474406EB /* bridge.js */; };
+		72CDD34B939441A60EE59765 /* Mirror.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E75B6EE61DBBBAD265D7F3 /* Mirror.swift */; };
+		8AFA9819725D331DD2F676A4 /* BundleSchemeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A722974FECBE0F0F2C9596E /* BundleSchemeHandler.swift */; };
+		9FAE5615001A3D6DF00296FE /* FlatlayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13801217DD9512CA4D9C6A93 /* FlatlayApp.swift */; };
+		BAF121F33C98EC9AEE3B14F5 /* subject.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9A488427F3F4DB50A28BF122 /* subject.jpg */; };
+		E9A4CA4881BD11533CFE0C42 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9A1607AEEC6CBAEFD8D88E95 /* Assets.xcassets */; };
+		EDEF578A6DF15BA41124D6FD /* SmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 602F0ECC13854064093325E8 /* SmokeTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		917A0AC8612C59E85095E6FE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5255C5D5940A5C9F775756BD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F0210D24C1873547A4E4BA3D;
+			remoteInfo = Flatlay;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		13801217DD9512CA4D9C6A93 /* FlatlayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlatlayApp.swift; sourceTree = "<group>"; };
+		3A722974FECBE0F0F2C9596E /* BundleSchemeHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BundleSchemeHandler.swift; sourceTree = "<group>"; };
+		3F1D8C27744BB170D997AEDA /* FlatlayUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FlatlayUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		51E75B6EE61DBBBAD265D7F3 /* Mirror.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mirror.swift; sourceTree = "<group>"; };
+		602F0ECC13854064093325E8 /* SmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmokeTests.swift; sourceTree = "<group>"; };
+		71E758F982C12DB9474406EB /* bridge.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = bridge.js; sourceTree = "<group>"; };
+		902A300AF9A53D1CC094E225 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		9A1607AEEC6CBAEFD8D88E95 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9A488427F3F4DB50A28BF122 /* subject.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = subject.jpg; sourceTree = "<group>"; };
+		B73E553059842BA684A0B9DD /* PhotoSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoSource.swift; sourceTree = "<group>"; };
+		B97C2C97129D659BA6C07E6D /* NotebookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookView.swift; sourceTree = "<group>"; };
+		DAF4F7CACB09DFCC517652C1 /* Flatlay.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Flatlay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E58867D03D48A78A54940376 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1819B523FF46E27C3FAE2FC6 /* FlatlayUITests */ = {
+			isa = PBXGroup;
+			children = (
+				602F0ECC13854064093325E8 /* SmokeTests.swift */,
+				9A488427F3F4DB50A28BF122 /* subject.jpg */,
+			);
+			path = FlatlayUITests;
+			sourceTree = "<group>";
+		};
+		440EED3A44B8D615A5870D11 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DAF4F7CACB09DFCC517652C1 /* Flatlay.app */,
+				3F1D8C27744BB170D997AEDA /* FlatlayUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6CD6F33FA528F8DA6388655D = {
+			isa = PBXGroup;
+			children = (
+				CE916FECE193E0E7788DF149 /* Flatlay */,
+				1819B523FF46E27C3FAE2FC6 /* FlatlayUITests */,
+				440EED3A44B8D615A5870D11 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CE916FECE193E0E7788DF149 /* Flatlay */ = {
+			isa = PBXGroup;
+			children = (
+				9A1607AEEC6CBAEFD8D88E95 /* Assets.xcassets */,
+				71E758F982C12DB9474406EB /* bridge.js */,
+				3A722974FECBE0F0F2C9596E /* BundleSchemeHandler.swift */,
+				13801217DD9512CA4D9C6A93 /* FlatlayApp.swift */,
+				E58867D03D48A78A54940376 /* Info.plist */,
+				51E75B6EE61DBBBAD265D7F3 /* Mirror.swift */,
+				B97C2C97129D659BA6C07E6D /* NotebookView.swift */,
+				B73E553059842BA684A0B9DD /* PhotoSource.swift */,
+				902A300AF9A53D1CC094E225 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Flatlay;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F0210D24C1873547A4E4BA3D /* Flatlay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4326DA6C123F9AC6E3782A6F /* Build configuration list for PBXNativeTarget "Flatlay" */;
+			buildPhases = (
+				70AEA90F8251553D984EC2FA /* Sources */,
+				3DCAE6806A76CA3FE122D019 /* Resources */,
+				68A8A0672F43569325E82852 /* Bundle the notebook */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Flatlay;
+			packageProductDependencies = (
+			);
+			productName = Flatlay;
+			productReference = DAF4F7CACB09DFCC517652C1 /* Flatlay.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F639651F1CB5D2874E52C5D8 /* FlatlayUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 320BC17CCF81879FCE084A24 /* Build configuration list for PBXNativeTarget "FlatlayUITests" */;
+			buildPhases = (
+				5D76909017ED6C43854794D4 /* Sources */,
+				C9B9C5BEFA1DF148F44AAC79 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C8988E33C1DADEEB16984560 /* PBXTargetDependency */,
+			);
+			name = FlatlayUITests;
+			packageProductDependencies = (
+			);
+			productName = FlatlayUITests;
+			productReference = 3F1D8C27744BB170D997AEDA /* FlatlayUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5255C5D5940A5C9F775756BD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					F0210D24C1873547A4E4BA3D = {
+						DevelopmentTeam = 949H4P5KYZ;
+						ProvisioningStyle = Automatic;
+					};
+					F639651F1CB5D2874E52C5D8 = {
+						DevelopmentTeam = 949H4P5KYZ;
+						ProvisioningStyle = Automatic;
+						TestTargetID = F0210D24C1873547A4E4BA3D;
+					};
+				};
+			};
+			buildConfigurationList = B49BAAC53C3726C5254294FF /* Build configuration list for PBXProject "Flatlay" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6CD6F33FA528F8DA6388655D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 440EED3A44B8D615A5870D11 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F0210D24C1873547A4E4BA3D /* Flatlay */,
+				F639651F1CB5D2874E52C5D8 /* FlatlayUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3DCAE6806A76CA3FE122D019 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9A4CA4881BD11533CFE0C42 /* Assets.xcassets in Resources */,
+				2C46E2AA41A47950ADB67BA8 /* PrivacyInfo.xcprivacy in Resources */,
+				6E532E4B2716A9CA99424204 /* bridge.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9B9C5BEFA1DF148F44AAC79 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BAF121F33C98EC9AEE3B14F5 /* subject.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		68A8A0672F43569325E82852 /* Bundle the notebook */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle the notebook";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail\nOUT=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/web\"\necho \"notebook from ${WEB_SRC} -> ${OUT}\"\n[ -f \"${WEB_SRC}/index.html\" ] || { echo \"error: notebook not found at WEB_SRC=${WEB_SRC}\"; exit 1; }\nmkdir -p \"${OUT}\"\n# the engine (Chrome-extension-only files left out); rsync -a doesn't carry xattrs, so iCloud's tags stay behind\nrsync -a --delete --exclude '.*' --exclude '*.md' --exclude 'manifest.json' --exclude 'icons/' \\\n  --exclude 'extension/sw.js' --exclude 'extension/punch.js' --exclude 'fonts/' \\\n  \"${WEB_SRC}/\" \"${OUT}/\"\nrsync -a --delete --exclude '.*' \"${SRCROOT}/Fonts/\" \"${OUT}/fonts/\"\n# fonts come from the bundle, not Google, so the notebook works offline\n/usr/bin/python3 - \"${OUT}/index.html\" <<'PY'\nimport re, sys\np = sys.argv[1]; s = open(p).read()\ns = re.sub(r'<link rel=\"preconnect\"[^>]*>\\n?', '', s)\ns = re.sub(r'<link href=\"https://fonts\\.googleapis\\.com/[^\"]*\" rel=\"stylesheet\">', '<link href=\"fonts/fonts.css\" rel=\"stylesheet\">', s)\nopen(p, 'w').write(s)\nPY\n# codesign refuses resource forks / Finder info (the homebase trap)\nxattr -cr \"${OUT}\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5D76909017ED6C43854794D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EDEF578A6DF15BA41124D6FD /* SmokeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70AEA90F8251553D984EC2FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8AFA9819725D331DD2F676A4 /* BundleSchemeHandler.swift in Sources */,
+				9FAE5615001A3D6DF00296FE /* FlatlayApp.swift in Sources */,
+				72CDD34B939441A60EE59765 /* Mirror.swift in Sources */,
+				0454E2C29309BE3B7DD3450A /* NotebookView.swift in Sources */,
+				426B894E002806877EE3807D /* PhotoSource.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C8988E33C1DADEEB16984560 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F0210D24C1873547A4E4BA3D /* Flatlay */;
+			targetProxy = 917A0AC8612C59E85095E6FE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		076E43FD9EDD074004C70E32 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.elle.flatlaynotebook.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Flatlay;
+			};
+			name = Release;
+		};
+		5163C2BDF95E0F3BD1B32A73 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 949H4P5KYZ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+				WEB_SRC = "$(SRCROOT)/../browser";
+			};
+			name = Debug;
+		};
+		88DCB77858C8773A871A35B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 949H4P5KYZ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+				WEB_SRC = "$(SRCROOT)/../browser";
+			};
+			name = Release;
+		};
+		AC7986F17C754EA9D9847A9B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.elle.flatlaynotebook.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Flatlay;
+			};
+			name = Debug;
+		};
+		C89879D81C6404C8D860FB08 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Flatlay/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Flatlay;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.elle.flatlaynotebook;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EBE5220435602A2F47F2D3D2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Flatlay/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Flatlay;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.elle.flatlaynotebook;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		320BC17CCF81879FCE084A24 /* Build configuration list for PBXNativeTarget "FlatlayUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC7986F17C754EA9D9847A9B /* Debug */,
+				076E43FD9EDD074004C70E32 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4326DA6C123F9AC6E3782A6F /* Build configuration list for PBXNativeTarget "Flatlay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C89879D81C6404C8D860FB08 /* Debug */,
+				EBE5220435602A2F47F2D3D2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B49BAAC53C3726C5254294FF /* Build configuration list for PBXProject "Flatlay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5163C2BDF95E0F3BD1B32A73 /* Debug */,
+				88DCB77858C8773A871A35B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5255C5D5940A5C9F775756BD /* Project object */;
+}
