@@ -28,11 +28,18 @@ You need Google Chrome. There's nothing to install or build.
 - **Open the notebook:** press ⌃N, click "open notebook" in the toast, or click the icon on a new tab.
 - **Sticker sheet:** it sits on the right edge of the desk. Click its tab to slide it out, then drag stickers onto a page.
 
-Your notebook is stored inside this copy of the extension. If you remove the extension, the data goes with it, so export first (Settings ▸ export).
+Your notebook is stored inside this copy of the extension. If you remove the extension, the data goes with it. Chrome also gives an unpacked extension a new ID (and an empty store) if you move its folder, so pick a home for it first. Settings ▸ export saves your pages as a PDF or images; the browser version has no restorable backup yet.
 
-### Option B: just open the file (flipping only)
+### Option B: without the extension
 
-Double-click `browser/index.html`. Page turning and the desk work, but stickers don't, because they need the extension's storage.
+Serve the folder and open it in Chrome or Safari:
+
+```sh
+cd scraps/browser
+python3 -m http.server
+```
+
+Then visit `http://localhost:8000/`. Everything works except cutting stickers from web pages: page turns, the pencil and pen, prints, and cutting stickers from your own photos (sticker sheet ▸ *cut out from a photo*). Your notebook is saved in that browser for that address.
 
 ## iPad
 
@@ -67,7 +74,7 @@ With a free Apple ID, the app stops opening after **7 days**. Plug in and press 
 
 ### Simulator (no iPad needed)
 
-Pick any iPad simulator in Xcode and press ⌘R. There's no Pencil in the simulator, so a finger (the mouse) stands in for it. Vision subject lift doesn't run there either.
+Pick any iPad simulator in Xcode and press ⌘R. There's no Pencil in the simulator, so a finger (the mouse) stands in for it. There's no camera either, so *Camera* doesn't appear in the photo menu.
 
 ### If you change the project settings
 

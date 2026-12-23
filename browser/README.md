@@ -6,7 +6,7 @@ that punches stickers out of any web page onto a sticker sheet beside it.
 ## Load the extension
 
 1. Open `chrome://extensions` and turn on **Developer mode** (top right).
-2. Click **Load unpacked** and pick this folder (`flatlay-notebook`).
+2. Click **Load unpacked** and pick this folder (`browser`).
 3. Pin **Flatlay Notebook** to the toolbar if you like.
 
 ## Use it

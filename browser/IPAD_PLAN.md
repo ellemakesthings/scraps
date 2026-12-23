@@ -44,13 +44,13 @@ Shared engine changes (2026-11-15): `pencil.js` (loaded first: pen routing, palm
 - [ ] On device: the colour lift (`backdrop-filter`) cost at full screen, Web Audio unlocking on first tap, pointer events from Pencil vs finger, `getCoalescedEvents` support.
 - [ ] Fix whatever breaks; note frame rate on device during a page turn and a sticker drag.
 
-### Phase 1: the app shell (2 to 3 days) · done 2026-11-15 — `~/Developer/flatlay-ipad` (xcodegen; see its README)
+### Phase 1: the app shell (2 to 3 days) · done 2026-11-15, now `ipad/` in this repo (xcodegen; see its README)
 - [x] Xcode project, SwiftUI app, iPad only, landscape only.
 - [x] `WKWebView` loading the bundled files through a custom URL scheme (`flatlay://`), not `file://`, so IndexedDB, fetch and canvas all behave.
 - [x] Full screen: status bar and home indicator hidden, no bounce scrolling, no pinch zoom, no text-selection loupe or long-press menus.
 - [x] Launch screen in the desk colour so there's no white flash; app icon.
 - [x] Fonts bundled (Google Fonts woff2, 23 MB) so it works offline; build script rewrites the link.
-- [x] Keep the iCloud-xattr build trap from homebase in mind (build outside iCloud-synced folders). Project lives in ~/Developer; the build script rsyncs this folder in and runs `xattr -cr`.
+- [x] Keep the iCloud-xattr build trap from homebase in mind (build outside iCloud-synced folders). Build from a local (non-iCloud) clone; the build script rsyncs `browser/` in and runs `xattr -cr`.
 
 ### Phase 2: Pencil and fingers (2 to 3 days) · done except on-device latency check
 - [x] Split input by `pointerType`: `pen` draws, `touch` turns and moves.
