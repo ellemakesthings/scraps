@@ -39,7 +39,7 @@ Native shell for the Flatlay Notebook. A SwiftUI app runs the shared web engine 
 
 ## Put it on the iPad
 
-1. **Xcode ▸ Settings ▸ Accounts**: sign in with your Apple ID (personal team 949H4P5KYZ).
+1. **Xcode ▸ Settings ▸ Accounts**: sign in with your Apple ID.
 2. Plug the iPad in with USB-C, unlock it, and tap **Trust**.
 3. On the iPad: **Settings ▸ Privacy & Security ▸ Developer Mode** on. The iPad restarts.
 4. In Xcode, pick the iPad as the run destination and press ⌘R.

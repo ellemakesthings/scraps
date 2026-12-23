@@ -140,11 +140,11 @@
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
 					F0210D24C1873547A4E4BA3D = {
-						DevelopmentTeam = 949H4P5KYZ;
+						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
 					};
 					F639651F1CB5D2874E52C5D8 = {
-						DevelopmentTeam = 949H4P5KYZ;
+						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
 						TestTargetID = F0210D24C1873547A4E4BA3D;
 					};
@@ -299,7 +299,7 @@
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = 949H4P5KYZ;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
@@ -369,7 +369,7 @@
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = 949H4P5KYZ;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;

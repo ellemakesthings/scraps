@@ -6,7 +6,7 @@ options:
   createIntermediateGroups: true
 settings:
   base:
-    DEVELOPMENT_TEAM: 949H4P5KYZ        # Eliana Jansick (Personal Team) — swap for the paid team when it exists
+    DEVELOPMENT_TEAM: ""        # set your own Apple team here, or pick it in Xcode > Signing & Capabilities
     CODE_SIGN_STYLE: Automatic
     SWIFT_VERSION: "5.0"
     TARGETED_DEVICE_FAMILY: "2"         # iPad only
